@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RDI · Seu campo em perspectiva</title>
+  <meta name="description" content="O que o RDI já faz, o que o método INLA encontrou no pivô BR_MT_165 e os próximos passos: geolocalizar a anomalia e chamar o técnico para a vistoria.">
+  <link rel="icon" href="assets/img/logo-isf-marca.png">
+  <link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+  <main class="palco" id="palco" aria-roledescription="apresentação" aria-label="RDI: seu campo em perspectiva">
+
+    <!-- 1 · Capa -->
+    <section class="slide slide--capa" data-titulo="Capa">
+      <img class="capa__fundo" src="assets/img/satelite-pivos.webp" alt="">
+      <div class="capa__conteudo">
+        <img class="capa__logo" src="assets/img/logo-isf.png" alt="Irrigação Sem Fronteiras">
+        <p class="olho">RDI · Dezembro de 2026</p>
+        <h1 class="titulo">Seu campo <span class="destaque">em perspectiva</span></h1>
+        <p class="lead">Como o RDI usa imagens de satélite e estatística para encontrar falhas de irrigação nos pivôs — e levar o técnico direto ao ponto.</p>
+        <ol class="capa__roteiro">
+          <li><span>01</span>O que o RDI já faz</li>
+          <li><span>02</span>O caso real do pivô BR_MT_165</li>
+          <li><span>03</span>Para onde vamos</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2 · O problema -->
+    <section class="slide" data-titulo="O problema">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">O problema</span></header>
+      <div class="duas-colunas duas-colunas--larga-esquerda">
+        <div>
+          <h2>Um pivô irriga uma área de <span class="destaque">230 campos de futebol</span>. A falha começa onde ninguém está olhando.</h2>
+          <ul class="pontos">
+            <li><span class="pontos__icone" aria-hidden="true">💧</span><p>Quando a pressão cai, a água deixa de chegar com força na ponta da lateral: <strong>a borda do círculo recebe menos.</strong></p></li>
+            <li><span class="pontos__icone" aria-hidden="true">👀</span><p>Do chão, a lavoura parece igual. O sintoma aparece aos poucos: primeiro na folha, depois na colheita.</p></li>
+            <li><span class="pontos__icone" aria-hidden="true">🥾</span><p>Só a borda do pivô BR_MT_165 tem <strong>4,5 km</strong>. Quem vai a campo precisa saber onde procurar.</p></li>
+          </ul>
+        </div>
+        <aside class="card card--numero">
+          <p class="numero" data-valor="pivos.BR_MT_165.area_ha" data-formato="inteiro">164</p>
+          <p class="numero__unidade">hectares</p>
+          <p class="numero__texto">num único pivô, o BR_MT_165, em Primavera do Leste (MT): 723 m do centro à borda.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3 · A ideia -->
+    <section class="slide" data-titulo="Olhar de cima">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">A ideia</span></header>
+      <div class="duas-colunas">
+        <figure class="foto-satelite">
+          <img src="assets/img/satelite-pivos.webp" alt="Imagem de satélite de uma região com dezenas de pivôs circulares, uns verdes e outros com solo exposto.">
+          <figcaption>Pivôs vistos de cima: os círculos verdes estão com lavoura; os claros, com solo exposto.</figcaption>
+        </figure>
+        <div>
+          <h2>Olhar de cima, <span class="destaque">a cada 5 dias</span></h2>
+          <ul class="pontos pontos--compacto">
+            <li><span class="pontos__numero">1</span><p>O satélite europeu <strong>Sentinel-2</strong> fotografa a fazenda a cada 5 dias, com imagens gratuitas.</p></li>
+            <li><span class="pontos__numero">2</span><p>Cada ponto da imagem cobre <strong>10 × 10 metros</strong>: o BR_MT_165 vira mais de <strong>16 mil medições</strong>.</p></li>
+            <li><span class="pontos__numero">3</span><p>Além da cor que o olho vê, o satélite mede a luz que a planta reflete. Dela saem dois sinais:</p></li>
+          </ul>
+          <div class="chips">
+            <span class="chip"><strong>NDVI</strong> vigor da planta</span>
+            <span class="chip"><strong>NDMI</strong> água na folha</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · O que o RDI já faz -->
+    <section class="slide" data-titulo="O que o RDI já faz">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Hoje, em produção</span></header>
+      <h2>O que o RDI <span class="destaque">já faz</span></h2>
+      <div class="grade-recursos">
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">📍</span><h3>Cadastro no mapa</h3><p>Marque o centro e o raio do pivô; a área em hectares sai sozinha.</p></article>
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">🛰️</span><h3>Imagens todo dia</h3><p>O sistema busca as imagens novas e descarta as nubladas, sem ninguém pedir.</p></article>
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">📈</span><h3>Indicador RDI</h3><p>Uma nota de uniformidade da irrigação para cada imagem, com o histórico.</p></article>
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">🗺️</span><h3>Mapas de calor</h3><p>Vigor, umidade e mais índices, data a data, para enxergar dentro do pivô.</p></article>
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">🔁</span><h3>Comparar datas e pivôs</h3><p>Separe uma oscilação passageira de uma tendência que precisa de ação.</p></article>
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">📋</span><h3>Visão da operação</h3><p>Todos os pivôs do pior para o melhor: é a ordem de inspeção.</p></article>
+        <article class="card recurso"><span class="recurso__icone" aria-hidden="true">👥</span><h3>Equipe</h3><p>O gestor cadastra produtores e técnicos, que entram pelo aplicativo.</p></article>
+        <article class="card recurso recurso--destaque"><span class="recurso__icone" aria-hidden="true">✨</span><h3>Novo: máscara INLA</h3><p>Mostra onde o pivô está abaixo do normal, com grau de certeza.</p></article>
+      </div>
+    </section>
+
+    <!-- 5 · Nem toda mancha é problema -->
+    <section class="slide" data-titulo="Você vê a falha?">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">O desafio</span></header>
+      <div class="duas-colunas">
+        <figure class="papel mapa">
+          <img src="assets/img/brmt165-ndvi.png" alt="Mapa de vigor do pivô BR_MT_165 em 12 de julho de 2023: o círculo é quase todo verde, com a borda sul um pouco mais clara.">
+          <figcaption>Mapa de vigor (NDVI) do BR_MT_165 em 12/07/2023, como o painel mostra.</figcaption>
+        </figure>
+        <div>
+          <h2>Você consegue ver <span class="destaque">a falha</span> aqui?</h2>
+          <p class="texto">Este é o mapa de vigor do dia em que o técnico encontrou o problema. A diferença existe, mas é sutil: a borda está só <strong>0,04</strong> abaixo do interior, numa escala de 0 a 1.</p>
+          <p class="texto">E o mapa também tem ruído: as trilhas das rodas, o caminho de acesso, um ponto ou outro mais claro.</p>
+          <p class="chamada">Olhando só a cor, é fácil ver problema onde não há — e deixar passar o que importa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · O INLA em linguagem simples -->
+    <section class="slide" data-titulo="O que é o INLA">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">O método</span></header>
+      <h2>INLA: a estatística que <span class="destaque">separa o sinal do ruído</span></h2>
+      <ol class="passos">
+        <li class="card passo">
+          <svg class="passo__figura" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" class="fig-pivo"/><g class="fig-grade"><path d="M20 40h80M20 60h80M20 80h80M40 20v80M60 20v80M80 20v80"/></g></svg>
+          <h3>Divide o pivô</h3>
+          <p>em quadrados de <strong>20 × 20 m</strong>.</p>
+        </li>
+        <li class="card passo">
+          <svg class="passo__figura" viewBox="0 0 120 120" aria-hidden="true"><rect x="45" y="45" width="30" height="30" class="fig-foco"/><rect x="45" y="12" width="30" height="30" class="fig-viz"/><rect x="45" y="78" width="30" height="30" class="fig-viz"/><rect x="12" y="45" width="30" height="30" class="fig-viz"/><rect x="78" y="45" width="30" height="30" class="fig-viz"/></svg>
+          <h3>Compara com os vizinhos</h3>
+          <p>e com o normal do próprio pivô, descontando o ruído do satélite.</p>
+        </li>
+        <li class="card passo">
+          <svg class="passo__figura" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" class="fig-pivo"/><path d="M60 60 L60 114 A54 54 0 0 1 6 60 Z" class="fig-alerta"/><g class="fig-pontos"><circle cx="30" cy="80" r="3"/><circle cx="42" cy="96" r="3"/><circle cx="20" cy="66" r="3"/><circle cx="52" cy="106" r="3"/><circle cx="34" cy="100" r="3"/></g></svg>
+          <h3>Marca só o que é certo</h3>
+          <p>onde há <strong>97,5% de certeza</strong> de que a lavoura está abaixo do normal.</p>
+        </li>
+      </ol>
+      <div class="analogia">
+        <p>É como um agrônomo experiente: não se impressiona com uma folha amarela isolada, mas desconfia quando <strong>uma faixa inteira</strong> está mais fraca.</p>
+        <p class="nota">INLA (<em>Integrated Nested Laplace Approximation</em>) é um método bayesiano usado em saúde pública e ecologia para fazer mapas com incerteza. No RDI, cada mapa leva cerca de 5 segundos.</p>
+      </div>
+    </section>
+
+    <!-- 7 · O caso -->
+    <section class="slide" data-titulo="O caso real">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">O caso real</span></header>
+      <div class="duas-colunas duas-colunas--larga-esquerda">
+        <div>
+          <h2>12 de julho de 2023: <span class="destaque">o laudo de campo</span></h2>
+          <p class="texto">Numa fazenda em Primavera do Leste (MT), a vistoria registrou <strong>baixa pressurização</strong> em dois pivôs. Um terceiro, na mesma fazenda, estava normal.</p>
+          <p class="pergunta">Se o RDI estivesse olhando, ele teria visto? E quanto tempo antes?</p>
+        </div>
+        <ul class="pivos">
+          <li class="card pivo pivo--falha"><span class="pivo__selo">Laudo: baixa pressão</span><strong>BR_MT_165</strong><span data-valor="pivos.BR_MT_165.area_ha" data-formato="ha">164 ha</span></li>
+          <li class="card pivo pivo--falha"><span class="pivo__selo">Laudo: baixa pressão</span><strong>BR_MT_200</strong><span data-valor="pivos.BR_MT_200.area_ha" data-formato="ha">198 ha</span></li>
+          <li class="card pivo pivo--controle"><span class="pivo__selo">Sem falha · controle</span><strong>BR_MT_105</strong><span data-valor="pivos.BR_MT_105.area_ha" data-formato="ha">104 ha</span><small>Serve para conferir que o método não acusa falha onde ela não existe.</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8 · Resultado: revela -->
+    <section class="slide" data-titulo="O INLA revela a falha">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Resultado 1 · o quê</span></header>
+      <div class="duas-colunas">
+        <div class="papel mapa mapa--comparar">
+          <div class="antes-depois" id="antes-depois">
+            <img src="assets/img/brmt165-inla-ndvi.png" alt="Máscara INLA do BR_MT_165: a borda sul, sudoeste e oeste aparece em magenta pontilhado, abaixo do normal." class="antes-depois__base">
+            <img src="assets/img/brmt165-ndvi.png" alt="Mapa de vigor comum do BR_MT_165." class="antes-depois__topo">
+            <span class="antes-depois__linha" aria-hidden="true"></span>
+            <span class="antes-depois__rotulo antes-depois__rotulo--esq" aria-hidden="true">INLA</span>
+            <span class="antes-depois__rotulo antes-depois__rotulo--dir" aria-hidden="true">Mapa comum</span>
+          </div>
+          <label class="antes-depois__controle">
+            <span>Arraste para comparar a máscara INLA com o mapa comum</span>
+            <input type="range" min="0" max="100" value="50" id="corte">
+          </label>
+        </div>
+        <div>
+          <h2>O INLA revela <span class="destaque">o que o olho não vê</span></h2>
+          <dl class="numeros">
+            <div><dt><span data-valor="mascaras.BR_MT_165_NDVI.area_marcada_ha" data-formato="decimal">20,4</span> ha</dt><dd>abaixo do normal, <strong>todos na borda</strong> do BR_MT_165</dd></div>
+            <div><dt>0 ha</dt><dd>no interior do pivô, onde a água chega bem</dd></div>
+            <div><dt><span data-valor="mascaras.BR_MT_105_NDVI.area_marcada_ha" data-formato="inteiro">0</span> ha</dt><dd>no pivô de controle, que não tinha falha</dd></div>
+          </dl>
+          <ul class="legenda-mapa" aria-label="Legenda da máscara INLA">
+            <li><span class="amostra amostra--abaixo"></span>abaixo do normal</li>
+            <li><span class="amostra amostra--normal"></span>normal</li>
+            <li><span class="amostra amostra--acima"></span>acima do normal</li>
+            <li><span class="amostra amostra--pontos"></span>certeza estatística</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · Resultado: onde -->
+    <section class="slide" data-titulo="Onde está a falha">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Resultado 2 · onde</span></header>
+      <div class="duas-colunas">
+        <figure class="grafico-rosa">
+          <div id="rosa" class="rosa"></div>
+          <figcaption>Parte da borda marcada como abaixo do normal, em cada um dos 12 setores do pivô (vigor, 12/07/2023).</figcaption>
+        </figure>
+        <div>
+          <h2>Na borda <span class="destaque">sul, sudoeste e oeste</span></h2>
+          <p class="texto">Em 4 dos 12 setores da borda, de <strong data-valor="mascaras.BR_MT_165_NDVI.rosa_setores" data-formato="rosa-min">58%</strong> a <strong data-valor="mascaras.BR_MT_165_NDVI.rosa_setores" data-formato="rosa-max">83%</strong> da área está abaixo do normal. No norte e no leste, quase nada.</p>
+          <p class="texto">É a assinatura da pressão baixa: a água chega fraca justamente na ponta da lateral, na borda do círculo.</p>
+          <p class="chamada">A concentração no sudoeste sugere um desnível do terreno — uma hipótese para o técnico conferir no local.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · Resultado: quando -->
+    <section class="slide" data-titulo="Quando o sinal apareceu">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Resultado 3 · quando</span></header>
+      <h2>O primeiro sinal veio <span class="destaque">40 dias antes</span> do laudo</h2>
+      <div class="linha-tempo">
+        <div class="linha-tempo__grafico">
+          <div class="alternar" role="group" aria-label="Sinal mostrado no gráfico">
+            <button type="button" data-indice="NDMI" aria-pressed="true">Água na folha (NDMI)</button>
+            <button type="button" data-indice="NDVI" aria-pressed="false">Vigor (NDVI)</button>
+          </div>
+          <div id="tempo" class="tempo"></div>
+        </div>
+        <ul class="pontos pontos--compacto linha-tempo__texto">
+          <li><span class="pontos__numero">1</span><p>Cada ponto é uma imagem de satélite: quanto mais para baixo, <strong>mais seca a borda</strong> em relação ao interior.</p></li>
+          <li><span class="pontos__numero">2</span><p>Em <strong>02/06</strong>, a água na folha do BR_MT_165 já cruzou o limite de alerta: a planta sente falta d'água antes de perder o verde.</p></li>
+          <li><span class="pontos__numero">3</span><p>O pivô de controle <strong>nunca cruzou</strong> o limite em toda a safra.</p></li>
+          <li class="nota">As faixas claras marcam a emergência e a colheita: nessas fases o próprio ciclo forma anéis, e o teste não vale.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 11 · Confirmado e no ar -->
+    <section class="slide" data-titulo="Confirmado e no painel">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Resultado 4 · confiança</span></header>
+      <div class="duas-colunas duas-colunas--larga-esquerda">
+        <div>
+          <h2>Confirmado por dois métodos — e <span class="destaque">já no painel</span></h2>
+          <div class="metodos">
+            <article class="card"><p class="olho olho--pequeno">Método 1</p><h3>Imagem por imagem</h3><p>Cada data analisada sozinha.</p></article>
+            <span class="metodos__igual" aria-hidden="true">=</span>
+            <article class="card"><p class="olho olho--pequeno">Método 2</p><h3>A safra inteira de uma vez</h3><p>Espaço e tempo no mesmo modelo.</p></article>
+          </div>
+          <p class="texto">Nas 130 comparações, a mesma resposta: diferença máxima de 0,003. E o modelo da safra inteira estimou o pivô até num dia nublado, 22/07, com <strong>99,8% de probabilidade</strong> de a borda estar abaixo do normal, usando as datas vizinhas.</p>
+        </div>
+        <article class="produto" aria-label="Exemplo do card INLA no painel do RDI">
+          <header class="produto__cabeca"><span class="produto__ponto" aria-hidden="true"></span>INLA · NDVI<span class="produto__data">12/07/2023</span></header>
+          <img src="assets/img/brmt165-inla-ndvi.png" alt="Card do painel com a máscara INLA do BR_MT_165.">
+          <div class="produto__escala" aria-hidden="true"></div>
+          <p class="produto__polos"><span>−0,1 · Abaixo do normal</span><span>Acima do normal · 0,1</span></p>
+          <p class="produto__nota">No ar desde dezembro de 2026: o primeiro cálculo leva cerca de 10 segundos; depois, abre na hora.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 12 · Próximo: geolocalizar -->
+    <section class="slide" data-titulo="Geolocalizar a anomalia">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Próximo passo 1</span></header>
+      <div class="duas-colunas">
+        <div class="papel mapa mapa--zona">
+          <div class="zona-mapa" id="zona-mapa">
+            <img src="assets/img/brmt165-inla-ndvi.png" alt="Máscara INLA do BR_MT_165 com a zona sudoeste contornada e um pino no centro dela.">
+            <img src="assets/img/brmt165-zona1.png" alt="" class="zona-mapa__contorno">
+          </div>
+        </div>
+        <div>
+          <h2>Do mapa ao endereço: <span class="destaque">geolocalizar a anomalia</span></h2>
+          <p class="texto">O RDI vai transformar as manchas marcadas em <strong>zonas</strong>, com área, direção e coordenadas prontas para o GPS.</p>
+          <article class="card zona" id="zona-card">
+            <p class="olho olho--pequeno">Zona 1 · BR_MT_165</p>
+            <dl>
+              <div><dt>Área</dt><dd data-valor="mascaras.BR_MT_165_NDVI.zonas.0.area_ha" data-formato="ha">18,7 ha</dd></div>
+              <div><dt>Onde</dt><dd><span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.direcao">sudoeste</span>, a <span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.distancia_m" data-formato="inteiro">530</span> m do centro</dd></div>
+              <div><dt>Coordenadas</dt><dd class="mono"><span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.lat" data-formato="coord">−15,22724</span>, <span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.lon" data-formato="coord">−54,36683</span></dd></div>
+              <div><dt>Vigor</dt><dd><span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.desvio_medio" data-formato="abs2">0,11</span> abaixo do normal do pivô</dd></div>
+            </dl>
+          </article>
+          <p class="nota">Protótipo calculado com os dados reais do BR_MT_165 em 12/07/2023.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13 · Próximo: alerta ao técnico -->
+    <section class="slide" data-titulo="Alerta ao técnico">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Próximo passo 2</span></header>
+      <div class="duas-colunas duas-colunas--larga-direita">
+        <div class="celular" aria-label="Exemplo de alerta no celular do técnico">
+          <div class="celular__tela">
+            <p class="celular__hora">07:42</p>
+            <div class="notificacao">
+              <p class="notificacao__app"><img src="assets/img/logo-isf-marca.png" alt="">RDI · agora</p>
+              <p class="notificacao__titulo">Pivô BR_MT_165: zona abaixo do normal</p>
+              <p class="notificacao__texto"><span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.area_ha" data-formato="ha">18,7 ha</span> no <span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.direcao">sudoeste</span>, a <span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.distancia_m" data-formato="inteiro">530</span> m do centro. Toque para ver o mapa e a rota.</p>
+            </div>
+            <div class="celular__mapa"><img src="assets/img/brmt165-inla-ndvi.png" alt=""><span class="pino pino--pequeno" id="pino-celular" aria-hidden="true"></span></div>
+            <div class="celular__acoes"><span>Abrir rota</span><span>Registrar vistoria</span></div>
+          </div>
+        </div>
+        <div>
+          <h2>O alerta chega ao técnico, <span class="destaque">que vai direto ao ponto</span></h2>
+          <ol class="ciclo">
+            <li><span>1</span><p><strong>Satélite</strong> fotografa o pivô a cada 5 dias.</p></li>
+            <li><span>2</span><p><strong>INLA</strong> marca a zona abaixo do normal, com certeza.</p></li>
+            <li><span>3</span><p><strong>Alerta</strong> no celular do técnico, com mapa e coordenadas.</p></li>
+            <li><span>4</span><p><strong>Vistoria no local</strong>: foto e causa (pressão, bocal, vazamento).</p></li>
+            <li><span>5</span><p>O <strong>laudo volta ao RDI</strong> e ensina o sistema a acertar mais.</p></li>
+          </ol>
+          <p class="nota">Os perfis de técnico e de produtor já existem no RDI: o gestor cadastra a equipe, que entra pelo aplicativo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 · Valor -->
+    <section class="slide" data-titulo="O valor">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">O valor</span></header>
+      <h2>O que isso vale <span class="destaque">para cada um</span></h2>
+      <div class="valor">
+        <article class="card valor__item"><p class="olho olho--pequeno">Produtor</p><p class="valor__grande">40 dias</p><p>de antecedência no caso real: o primeiro sinal veio bem antes do laudo de campo.</p></article>
+        <article class="card valor__item"><p class="olho olho--pequeno">Técnico</p><p class="valor__grande"><span data-valor="mascaras.BR_MT_165_NDVI.zonas.0.area_ha" data-formato="decimal">18,7</span> ha</p><p>para vistoriar, direto no ponto, em vez de 164 ha e 4,5 km de borda.</p></article>
+        <article class="card valor__item"><p class="olho olho--pequeno">Gestor</p><p class="valor__grande">Todos</p><p>os pivôs priorizados, com o histórico de cada alerta e de cada vistoria.</p></article>
+      </div>
+      <p class="chamada chamada--centro">O objetivo: menos água e energia desperdiçadas, menos produtividade perdida e vistorias que encontram o que procuram.</p>
+    </section>
+
+    <!-- 15 · Pés no chão -->
+    <section class="slide" data-titulo="Com os pés no chão">
+      <header class="topo"><span class="topo__marca">RDI</span><span class="olho">Com os pés no chão</span></header>
+      <h2>O que ainda <span class="destaque">precisamos provar</span></h2>
+      <ul class="limites">
+        <li class="card"><h3>Um caso, não uma prova</h3><p>Três pivôs e um laudo. O próximo passo é medir acertos e alarmes falsos em muitos pivôs, com as vistorias dos técnicos.</p></li>
+        <li class="card"><h3>Lavoura fechada</h3><p>Na emergência e na colheita, o próprio ciclo da planta forma anéis. O teste vale com a lavoura formada.</p></li>
+        <li class="card"><h3>Nuvem e névoa</h3><p>Ainda atrapalham. Por enquanto usamos só as imagens limpas e deixamos o modelo estimar os dias nublados.</p></li>
+        <li class="card"><h3>Contorno de cada pivô</h3><p>Alguns pivôs usam o contorno da base pública, deslocado em até 90 m. Estamos migrando para o contorno medido na imagem.</p></li>
+      </ul>
+    </section>
+
+    <!-- 16 · Encerramento -->
+    <section class="slide slide--fim" data-titulo="Encerramento">
+      <img class="capa__fundo" src="assets/img/satelite-pivos.webp" alt="">
+      <div class="capa__conteudo">
+        <p class="olho">RDI · Irrigação Sem Fronteiras</p>
+        <h1 class="titulo">Do satélite ao técnico, <span class="destaque">no ponto certo</span>.</h1>
+        <ul class="resumo">
+          <li><strong>Hoje</strong> monitoramento automático dos pivôs, com mapas e o indicador de uniformidade.</li>
+          <li><strong>Comprovado</strong> no BR_MT_165, o INLA encontrou a falha do laudo e deu o primeiro sinal 40 dias antes.</li>
+          <li><strong>Próximo</strong> zonas com coordenadas e alerta para o técnico fazer a vistoria.</li>
+        </ul>
+        <p class="capa__site">rdi.irrigacaosemfronteiras.com.br</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="controles" aria-label="Navegação dos slides">
+    <button type="button" id="anterior" aria-label="Slide anterior">‹</button>
+    <p class="controles__contador" aria-hidden="true"><span id="atual">1</span> / <span id="total">16</span></p>
+    <button type="button" id="proximo" aria-label="Próximo slide">›</button>
+    <button type="button" id="tela-cheia" aria-label="Tela cheia (tecla F)">⛶</button>
+  </nav>
+  <div class="progresso" aria-hidden="true"><span id="barra"></span></div>
+  <p class="girar" aria-hidden="true">Gire o celular para ver os slides maiores ⟳</p>
+  <p class="sr-only" id="anuncio" aria-live="polite"></p>
+
+  <script src="assets/dados.js"></script>
+  <script src="assets/apresentacao.js"></script>
+</body>
+</html>
